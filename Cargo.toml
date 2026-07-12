@@ -1,0 +1,34 @@
+[package]
+name = "astar-studio"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.96"
+
+authors = ["TheBizzle <jason.bertsche@gmail.com>"]
+description = "A web app for interacting with my A* implementation"
+license = "BSD-3"
+repository = "https://github.com/TheBizzle/AStar-Studio-Rust"
+readme = "README.md"
+
+keywords = ["astar", "maze", "pathfinding", "web", "server"]
+categories = ["web-programming"]
+
+publish = false
+
+[dependencies]
+axum = { version = "0.8.9" }
+serde = { version = "1.0.228", features = ["derive"] }
+tokio = { version = "1.52.3", features = ["macros", "rt-multi-thread"] }
+tower-serve-static = { version = "0.1.2" }
+
+astar = { path = "./astar/astar" }
+pf_core = { path = "./astar/pf_core" }
+testset = { path = "./astar/testset" }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "deny"
+pedantic = "deny"
+nursery = "deny"

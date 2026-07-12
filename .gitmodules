@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:TheBizzle/AStar-Studio-Frontend
+[submodule "astar"]
+	path = astar
+	url = git@github.com:TheBizzle/AStar-Rust
